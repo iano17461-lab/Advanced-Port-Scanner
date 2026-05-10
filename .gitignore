@@ -1,0 +1,22 @@
+# Cartella report generati dallo scanner
+reports/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+
+# Configurazione VS Code (locale, non condivisibile)
+.vscode/
+settings.json
+
+# Ambienti virtuali
+venv/
+.env/
+env/
+
+# File di sistema
+.DS_Store
+Thumbs.db
